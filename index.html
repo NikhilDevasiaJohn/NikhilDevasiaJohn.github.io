@@ -273,9 +273,10 @@ h2 sup{font:500 14px "JetBrains Mono",monospace;color:var(--dim);margin-left:6px
 <style>
 .skills{padding-block:clamp(80px,10vw,144px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(32px,5vw,80px)}
 .skills .sub{margin:20px 0 0;color:var(--mute);font-size:17px;max-width:34ch}
-.edu{margin-top:32px;border-top:1px solid var(--line);padding-top:24px}
-.edu .mono{color:var(--dim)}
-.edu div{display:flex;justify-content:space-between;gap:12px;font-size:15.5px;padding:8px 0}
+@media(min-width:900px){.skills>div:first-child{position:sticky;top:110px;align-self:start}}
+.edu{display:flex;flex-direction:column}
+.edu div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15.5px;padding:6px 0}
+.edu strong{font-weight:600}
 .edu div span:last-child{font:13px "JetBrains Mono",monospace;color:var(--dim);white-space:nowrap}
 .edu small{color:var(--dim);font-size:15px}
 .grp{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line)}
@@ -289,12 +290,6 @@ h2 sup{font:500 14px "JetBrains Mono",monospace;color:var(--dim);margin-left:6px
   <div>
     <h2 data-rv>The <em class="s">toolkit</em></h2>
     <p class="sub" data-rv>What I reach for, from first notebook to production inference.</p>
-    <div class="edu" data-rv>
-      <span class="mono">Education &amp; training</span>
-      <div><span><strong style="font-weight:600">B.Sc. Computer Science</strong> <small>· University of Calicut</small></span><span>2018–21</span></div>
-      <div><span><strong style="font-weight:600">Web Development Intern</strong> <small>· Strokx Technologies</small></span><span>2021–22</span></div>
-      <div><span><strong style="font-weight:600">ML Trainee</strong> <small>· Packapeer Academy</small></span><span>2022–23</span></div>
-    </div>
   </div>
   <div>
     <div class="grp" data-rv><span class="mono">Languages</span><div class="chips"><span>Python</span><span>C/C++</span><span>SQL</span></div></div>
@@ -303,6 +298,11 @@ h2 sup{font:500 14px "JetBrains Mono",monospace;color:var(--dim);margin-left:6px
     <div class="grp" data-rv><span class="mono">MLOps</span><div class="chips"><span>Docker</span><span>MLflow</span><span>DVC</span><span>Git</span><span>ONNX</span><span>FastAPI</span><span>Streamlit</span></div></div>
     <div class="grp" data-rv><span class="mono">Cloud</span><div class="chips"><span>AWS</span><span>SageMaker</span><span>Lambda</span><span>GCP Vertex AI</span></div></div>
     <div class="grp" data-rv><span class="mono">Optimisation</span><div class="chips"><span>Pruning</span><span>Quantization</span><span>Inference optimisation</span></div></div>
+    <div class="grp" data-rv><span class="mono">Education &amp; training</span><div class="edu">
+      <div><span><strong>B.Sc. Computer Science</strong> <small>· University of Calicut</small></span><span>2018–21</span></div>
+      <div><span><strong>Web Development Intern</strong> <small>· Strokx Technologies</small></span><span>2021–22</span></div>
+      <div><span><strong>ML Trainee</strong> <small>· Packapeer Academy</small></span><span>2022–23</span></div>
+    </div></div>
   </div>
 </section>
 
